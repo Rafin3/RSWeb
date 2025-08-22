@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+  }
+  
+  header {
+    background-color: #202a46;
+    padding: 10px 0;
+    color: white;
+    position: fixed;
+    z-index: 100;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background 0.3s;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    background-color: #373f55;
+  }
+  
+  main {
+    padding: 40px;
+    text-align: center;
+  }
+  
+  @media (max-width: 600px) {
+    nav {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  .card {
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    text-decoration: none;
+  }
+  
+  .card:hover {
+    transform: scale(1.03);
+  }
+  
+  .card img{
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  
+  /* Container for dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Main button */
+.dropbtn {
+  background-color: #da1c1c00;
+  color: white;
+  padding: 0;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Dropdown content hidden by default */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #202a46;
+  min-width: 70px;
+  border: 1px solid #373f55;
+  border-radius: 6px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+  padding: 10px;
+}
+
+/* Style buttons inside dropdown */
+.dropdown-content button {
+  background-color: #202a46;
+  font-size: medium;
+  color: white;
+  padding: 2px;
+  border: none;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 1px;
+  margin-bottom: 1px;
+}
+
+.dropdown:hover {
+  background-color: #373f55;
+}
+
+.dropdown-content button:hover {
+  background-color: #555;
+}
+
+/* Show dropdown on hover (CSS-only method) */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
